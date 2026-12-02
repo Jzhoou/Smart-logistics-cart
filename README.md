@@ -1,6 +1,12 @@
-# 智能物流搬运小车下位机控制系统
+# 智能物流搬运机器人
 
-这是一个团队协作完成的智能物流小车项目。本仓库重点展示我负责的**下位机电控部分**：Arduino 端的任务调度、底盘与执行机构控制，以及与扫码器、串口屏、HWT101 姿态传感器和 OpenMV 视觉模块之间的串口通信。**本人也参与了部分机械建模工作**，机械结构由团队协作完成；上位机及其他团队成员独立负责的内容不作为本人的个人贡献声明。
+**队长｜机电与结构协同设计｜2025.01–2025.04**
+
+- 参与铝板与亚克力双层底盘以及升降、回转、夹爪机构设计。集成 42 步进电机、同步带、直线导轨与舵机，实现物料抓取、转运、放置及码垛。
+- 通过三维模型和实物试装排查 PCB、排线与机构之间的干涉。针对底板变形将下层结构改为 5 mm 铝板，并调整电池位置以平衡抓取机构偏载。
+- 完成双批次共 6 个物料搬运，获广东省大学生工程实践与创新能力大赛省三等奖。
+
+仓库收录团队 SolidWorks 模型及我负责的 Arduino 下位机控制程序。程序包括任务调度、底盘与执行机构控制，以及与扫码器、串口屏、HWT101 和 OpenMV 的串口通信。
 
 ## 仓库目录
 
@@ -92,6 +98,6 @@ Smart-logistics-cart/
 
 ## English summary
 
-This team project implements an intelligent logistics cart. **I was responsible for the low-level electrical control system and also contributed to part of the mechanical CAD modeling.** The mechanical design was developed collaboratively by the team. My electrical-control work covers Arduino-side task orchestration, chassis and actuator control, and serial integration with a barcode/QR scanner, display, HWT101 attitude sensor, and an OpenMV camera.
+I led the team and worked on electromechanical integration and mechanical design, including the two-layer chassis and lift, rotation, and gripper mechanisms. After checking interference in CAD and on the prototype, we switched the lower plate to 5 mm aluminum and repositioned the battery to counterbalance the gripper assembly. The robot transferred six items across two batches and earned third prize in the Guangdong provincial engineering practice and innovation competition. The repository includes team CAD and the Arduino control firmware I developed.
 
 The OpenMV MicroPython script detects red, green, and blue targets and reports classification and image offsets. The Arduino program parses the scanned task, coordinates pickup, color-based handling, temporary storage, and return movements, and controls the servo-driven gripper and motor drivers. Motion distances, angles, pulse counts, servo positions, ROIs, and color thresholds are specific to the original vehicle and require recalibration for other hardware or environments.
